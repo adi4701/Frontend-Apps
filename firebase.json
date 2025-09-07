@@ -1,0 +1,18 @@
+{
+
+  "hosting": {
+    "site": "netflix-clone-cbf3a-9eca7",
+    "public": "y",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
